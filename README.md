@@ -45,6 +45,8 @@ https://huggingface.co/shoresh-labs/seter-pii-he-ar - Seter: open (MIT) PII mode
 
 https://github.com/RivoksLab/tesseract-heb-rivok - heb_rivok: open (Apache-2.0) Tesseract models for printed Hebrew, including old print and niqqud. Drop-in .traineddata files, also on pip (tesseract-heb-rivok).
 
+https://github.com/simon-isf/yappr-skill - Yappr skill: build instructions, API reference and code templates for coding agents that build Hebrew voice agents on [Yappr](https://goyappr.com). Commercial platform; submitted by its vendor.
+
 
 ## License
 
