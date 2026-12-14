@@ -48,7 +48,7 @@ https://github.com/RivoksLab/tesseract-heb-rivok - heb_rivok: open (Apache-2.0) 
 https://github.com/simon-isf/yappr-skill - Yappr skill: build instructions, API reference and code templates for coding agents that build Hebrew voice agents on [Yappr](https://goyappr.com). Commercial platform; submitted by its vendor.
 https://huggingface.co/datasets/HeOCR/p-mod-open-v0 - Benchmark for modern unpointed Hebrew OCR with 31 pages and 65 images. [Zenodo DOI](https://doi.org/10.5281/zenodo.24505278) · [Leaderboard](https://huggingface.co/spaces/HeOCR/hebrew-ocr-leaderboard) · [heocr-bench](https://github.com/HeOCR/heocr-bench).
 
-https://github.com/showf68/hebstt - HebSTT: open (Apache-2.0) self-hosted Hebrew speech-to-text HTTP server around the official ivrit.ai Whisper turbo model. One-click start on a rented GPU with a ready-made Docker image, measured capacity and cost per GPU, full guide in Hebrew.
+https://github.com/showf68/hebstt - HebSTT: open (Apache-2.0) self-hosted Hebrew speech-to-text HTTP server with a Hebrew telephone model fine-tuned from ivrit.ai's Whisper turbo (showf/hebstt-he-v11-ct2: 28 % fewer errors on real phone calls). One-click start on a rented GPU with a ready-made Docker image, measured capacity and cost per GPU, full guide in Hebrew.
 
 
 ## License
