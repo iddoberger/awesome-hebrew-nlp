@@ -43,7 +43,7 @@ https://pody.io/api/mcp - Pody MCP Server — public read-only Model Context Pro
 https://github.com/roni5604/hebrew-words-db - Public-domain (CC0) list of 67,000+ Hebrew words, including plurals, verb conjugations and adjective forms. Plain TXT/JSON/CSV, no niqqud.
 https://huggingface.co/shoresh-labs/seter-pii-he-ar - Seter: open (MIT) PII models for Hebrew, Arabic and English, including standalone first names. In-browser ONNX demo: https://huggingface.co/spaces/yinonov/seter-demo
 
-https://github.com/RivoksLab/tesseract-heb-rivok - heb_rivok: open (Apache-2.0) Tesseract models for printed Hebrew, including old print and niqqud. Drop-in .traineddata files, also on pip (tesseract-heb-rivok).
+https://github.com/RivoksLab/tesseract-heb-rivok - heb_rivok: open Tesseract models for printed Hebrew, including old print and niqqud (2.2: CC BY-SA 4.0; 1.0.1: Apache-2.0). Drop-in .traineddata files, also on pip (tesseract-heb-rivok).
 
 https://github.com/simon-isf/yappr-skill - Yappr skill: build instructions, API reference and code templates for coding agents that build Hebrew voice agents on [Yappr](https://goyappr.com). Commercial platform; submitted by its vendor.
 https://huggingface.co/datasets/HeOCR/p-mod-open-v0 - Benchmark for modern unpointed Hebrew OCR with 31 pages and 65 images. [Zenodo DOI](https://doi.org/10.5281/zenodo.24505278) · [Leaderboard](https://huggingface.co/spaces/HeOCR/hebrew-ocr-leaderboard) · [heocr-bench](https://github.com/HeOCR/heocr-bench).
