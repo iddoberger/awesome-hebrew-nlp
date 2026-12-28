@@ -50,6 +50,8 @@ https://huggingface.co/datasets/HeOCR/p-mod-open-v0 - Benchmark for modern unpoi
 https://shema.agmonp.com/lp/self-improvement/?ref=github&utm_campaign=EXP-003 - Shema (שמע): local Hebrew and English conversation transcription and daily summarization for Android and Windows powered locally by ivrit.ai and Whisper models (commercial, 14-day free trial; submitted by its developer).
 
 https://github.com/showf68/hebstt - HebSTT: open (Apache-2.0) self-hosted Hebrew speech-to-text HTTP server with a Hebrew telephone model fine-tuned from ivrit.ai's Whisper turbo (showf/hebstt-he-v11-ct2: 28 % fewer errors on real phone calls). One-click start on a rented GPU with a ready-made Docker image, measured capacity and cost per GPU, full guide in Hebrew.
+https://gethearyou.com - [HearYou Voice](https://gethearyou.com): push-to-talk dictation for Windows (hold Ctrl+Win, speak, text is typed into any app). English and Hebrew, including mixed speech (commercial, 14-day free trial then one-time purchase; submitted by its developer).
+
 
 
 ## License
